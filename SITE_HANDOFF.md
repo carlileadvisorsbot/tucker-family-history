@@ -3,7 +3,7 @@
 ## Live site
 
 - URL: https://carlileadvisorsbot.github.io/tucker-family-history/
-- Current cache-bust URL: https://carlileadvisorsbot.github.io/tucker-family-history/?v=33-20261108
+- Current cache-bust URL: https://carlileadvisorsbot.github.io/tucker-family-history/?v=34-20261122
 - October 4, 2026: Tucker explicitly approved publishing the source-labeled portrait additions. Research remains Pass 27. Robert and Mary now have primary portraits, Jerry has a 2019 InkFreeNews gallery alternate, Tara has her named official Joe’s Kids portrait in the parent tree, and Lena keeps the Grosse Pointe News portrait; the commercial watermarked Toledo Blade image is linked only and is not reproduced. Public-reuse permission is not established or represented as granted. Existing local preview reports remain historical receipts.
 - Password: `9898`
 - GitHub repo: `carlileadvisorsbot/tucker-family-history`
@@ -99,3 +99,7 @@
 - November 1, 2026: Pass 32 adds visually verified Petersham birth entry for Azubah (June 23, 1740; Jonas + Thankfull) and corrects Thomas Jr.’s published probate locator to 22129, not 22191; Thomas 22128 independently corroborated. Original manuscripts, Sibbel identity and English origin remain open. No new public image/living-person detail. Cache-bust: 32-20261101.
 
 - November 8, 2026: Weekly Pass 33 adds catalog-only Petersham manuscript routes and Ward’s explicit Groton wording; actual birthplace and publican identity remain open. No new images or living-person details. Cache-bust: 33-20261108.
+
+
+## Pass 34 — 2026-11-22
+Rice p.21 supplies seven collateral birth candidates beside Azubah: Martha (1742), Jonas (1744), Deborah (1746), Daniel (1748), Isaac (1750), Thankfull (1752; father printed Jones), Peter (1754). The other six name Jonas and Thankful/Thankfull. The Publisher’s Note says places other than Petersham and Massachusetts are retained when named in originals. This sharpens but does not resolve Ward’s Groton birthplace conflict; no original register or publican-to-father identity proved.
