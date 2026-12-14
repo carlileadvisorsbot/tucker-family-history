@@ -3,7 +3,7 @@
 ## Live site
 
 - URL: https://carlileadvisorsbot.github.io/tucker-family-history/
-- Current cache-bust URL: https://carlileadvisorsbot.github.io/tucker-family-history/?v=36-20261206
+- Current cache-bust URL: https://carlileadvisorsbot.github.io/tucker-family-history/?v=37-20261213
 - October 4, 2026: Tucker explicitly approved publishing the source-labeled portrait additions. Research remains Pass 27. Robert and Mary now have primary portraits, Jerry has a 2019 InkFreeNews gallery alternate, Tara has her named official Joe’s Kids portrait in the parent tree, and Lena keeps the Grosse Pointe News portrait; the commercial watermarked Toledo Blade image is linked only and is not reproduced. Public-reuse permission is not established or represented as granted. Existing local preview reports remain historical receipts.
 - Password: `9898`
 - GitHub repo: `carlileadvisorsbot/tucker-family-history`
@@ -107,3 +107,5 @@ Rice p.21 supplies seven collateral birth candidates beside Azubah: Martha (1742
 - 2026-11-29: Pass 35 adds compiled collateral spouse/migration leads; senior Jonas’s migration explicitly uncertain. No new direct ancestor or portrait.
 
 - 2026-12-06: Pass 36 checks Calnek/Savary p.623 and preserves Wight’s probable Sybil bride identity. Cache-bust: 36-20261206. No new public image or living-person detail.
+
+- 2026-12-13: Pass 37 verifies Green p.97 marriage transcription (Sybele); parent identity remains probable. Adds MHS manuscript locators, catalog-only. Cache 37-20261213.
